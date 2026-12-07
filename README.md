@@ -7,7 +7,7 @@
 Building **Tary** — a voice-and-video AI assistant that runs your calls, browser, home and code — plus strictly defensive security tooling and real-world mobility software.
 
 [![Secrettary](https://img.shields.io/badge/secrettary.com-F8FAFC?style=for-the-badge&logo=sparkles&logoColor=10B981)](https://secrettary.com)
-[![Root Justice](https://img.shields.io/badge/Root_Justice-v0.2.0-F8FAFC?style=for-the-badge&logo=github&logoColor=7C3AED)](https://github.com/qanvass/root-justice)
+[![Root Justice](https://img.shields.io/badge/Root_Justice-v0.2.0-7C3AED?style=for-the-badge&logo=github&logoColor=7C3AED&labelColor=F8FAFC)](https://github.com/qanvass/root-justice)
 [![WheelCall](https://img.shields.io/badge/gowheelcall.com-F8FAFC?style=for-the-badge&logo=googlechrome&logoColor=0284C7)](https://gowheelcall.com)
 [![MatchDayATL](https://img.shields.io/badge/MatchDayATL-F8FAFC?style=for-the-badge&logo=globe&logoColor=D97706)](https://MatchDayATL.com)
 
