@@ -26,15 +26,25 @@
 
 ---
 
-### Featured Projects
+### Open-Source
 
 | Project | Focus | Stack |
 |---|---|---|
 | [**Root Justice**](https://github.com/qanvass/root-justice) | Strictly-defensive blue-team edge shield for AI/scanner containment, RDAP/ASN origin attribution, inline tarpit/decoys, and hash-chained STIX 2.1 / IC3 evidence (`469` offline tests) | Python (stdlib-only), Docker, SQLite |
 | [**TokenRelay**](https://github.com/qanvass/tokenrelay) | Intelligent orchestrator that routes IDE tasks to the best, most cost-efficient models | Python, LLM Routing |
-| [**Secrettary**](https://secrettary.com) & [**Tary Home Helper**](https://github.com/qanvass/tary-home-helper) | Full-stack personal AI assistant, voice/ambient workflows, and local Windows/home device automation | Python, TypeScript, Next.js |
-| [**WheelCall**](https://gowheelcall.com) | Driver operations, fleet coordination, and dispatch platform | TypeScript, React, Next.js |
-| [**MatchDayATL.com**](https://MatchDayATL.com) | Atlanta World Cup last-mile mobility & local business geo-marketing platform | TypeScript, Next.js, Supabase |
+| [**Tary Home Helper**](https://github.com/qanvass/tary-home-helper) | Local Windows bridge for private home-camera & device automation | Python, Windows |
+
+### Shipped Products & Private Platforms
+
+| Product | Focus | Stack |
+|---|---|---|
+| **Peercut** *(private)* | Peer-to-peer marketplace & mobile-ready web app (PWA / Android TWA) with live maps, Stripe payments, and real-time scheduling | Next.js 16, React 19, Supabase, Stripe, Google Maps |
+| [**Secrettary**](https://secrettary.com) *(private)* | Full-stack personal AI assistant, browser extension, voice/ambient workflows, and local home/PC automation | Python, TypeScript, Next.js |
+| [**WheelCall**](https://gowheelcall.com) · **WheelCall Eats** · **Service Side** *(private)* | End-to-end Atlanta mobility, food ordering, restaurant host/kitchen, and live-map driver dispatch suite | TypeScript, React, Next.js |
+| [**MatchDayATL.com**](https://MatchDayATL.com) *(private)* | Atlanta World Cup last-mile mobility & local business geo-marketing platform | TypeScript, Next.js, Supabase |
+| **GTAgent** *(private)* | Automated 3D architecture, Blender sync, and FiveM asset engineering pipeline | Python, Blender, TypeScript |
+| **Tapn** & **Paygent** *(private)* | Instant tap-to-pay & agentic payment workflow apps | TypeScript, Stripe |
+| [**BILLI: A Token Life**](https://billi-a-token-life.vercel.app) *(private)* | Video-first interactive film web experience | TypeScript, Next.js |
 
 ---
 
@@ -73,8 +83,8 @@
 <div align="center">
 
 <p>
-  <img src="./profile-summary-card-output/tokyo_night/3-stats.svg" alt="Quasar's GitHub Stats" height="170" />
-  <img src="./profile-summary-card-output/tokyo_night/1-repos-per-language.svg" alt="Top Languages by Repo" height="170" />
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Quasar's GitHub Stats" height="170" />
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top Languages by Repo" height="170" />
 </p>
 
 <p>
@@ -82,12 +92,12 @@
 </p>
 
 <p>
-  <img src="./profile-summary-card-output/tokyo_night/0-profile-details.svg" alt="Profile Details & Contribution Curve" width="100%" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile Details & Contribution Curve" width="100%" />
 </p>
 
 <p>
-  <img src="./profile-summary-card-output/tokyo_night/2-most-commit-language.svg" alt="Top Languages by Commit" height="170" />
-  <img src="./profile-summary-card-output/tokyo_night/4-productive-time.svg" alt="Commits by Hour (UTC-05:00)" height="170" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top Languages by Commit" height="170" />
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Commits by Hour (UTC-05:00)" height="170" />
 </p>
 
 <picture>
