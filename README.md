@@ -30,7 +30,7 @@ Building **Tary** — a voice-and-video AI assistant that runs your calls, brows
 
 ### Now Building
 
-**[Secrettary · Tary](https://secrettary.com)** — a full-stack personal AI assistant with a live voice-and-video avatar, phone answering (Twilio → Vapi), a Chrome extension that works in your own signed-in tabs, home and PC automation, and **Tary Works**, an AI creative & development studio in the browser.
+**[Secrettary · Tary](https://secrettary.com)** — a personal AI assistant with a live voice-and-video avatar, a browser extension, and **Tary Works**, an AI creative & development studio in the browser.
 
 ### Open-Source
 
@@ -46,12 +46,12 @@ Building **Tary** — a voice-and-video AI assistant that runs your calls, brows
 
 | Product | Focus | Stack |
 |---|---|---|
-| [**Secrettary**](https://secrettary.com) *(private)* | Full-stack personal AI assistant, browser extension, voice/ambient workflows, and local home/PC automation | Python, TypeScript, Next.js |
-| **Peercut** *(private)* | Peer-to-peer marketplace & mobile-ready web app (PWA / Android TWA) with live maps, Stripe payments, and real-time scheduling | Next.js 16, React 19, Supabase, Stripe, Google Maps |
+| [**Secrettary**](https://secrettary.com) *(private)* | Personal AI assistant, browser extension and voice workflows | TypeScript, Python |
+| **Peercut** *(private)* | Peer-to-peer marketplace & mobile-ready web app with live maps, payments and scheduling | TypeScript, React |
 | [**WheelCall**](https://gowheelcall.com) · **WheelCall Eats** · **Service Side** *(private)* | End-to-end Atlanta mobility, food ordering, restaurant host/kitchen, and live-map driver dispatch suite | TypeScript, React, Next.js |
-| [**MatchDayATL.com**](https://MatchDayATL.com) *(private)* | Atlanta World Cup last-mile mobility & local business geo-marketing platform | TypeScript, Next.js, Supabase |
+| [**MatchDayATL.com**](https://MatchDayATL.com) *(private)* | Atlanta World Cup last-mile mobility & local business geo-marketing platform | TypeScript, Next.js |
 | **GTAgent** *(private)* | Automated 3D architecture, Blender sync, and FiveM asset engineering pipeline | Python, Blender, TypeScript |
-| **Tapn** & **Paygent** *(private)* | Instant tap-to-pay & agentic payment workflow apps | TypeScript, Stripe |
+| **Tapn** & **Paygent** *(private)* | Instant tap-to-pay & agentic payment workflow apps | TypeScript |
 | [**BILLI: A Token Life**](https://billi-a-token-life.vercel.app) *(private)* | Video-first interactive film web experience | TypeScript, Next.js |
 
 ---
@@ -64,7 +64,6 @@ Building **Tary** — a voice-and-video AI assistant that runs your calls, brows
 ![TypeScript](https://img.shields.io/badge/TypeScript-F8FAFC?style=for-the-badge&logo=typescript&logoColor=3178C6)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F8FAFC?style=for-the-badge&logo=javascript&logoColor=CA8A04)
 ![Dart](https://img.shields.io/badge/Dart-F8FAFC?style=for-the-badge&logo=dart&logoColor=0175C2)
-![PowerShell](https://img.shields.io/badge/PowerShell-F8FAFC?style=for-the-badge&logo=powershell&logoColor=5391FE)
 ![SQL](https://img.shields.io/badge/SQL-F8FAFC?style=for-the-badge&logo=sqlite&logoColor=2563EB)
 
 **AI, Security & Edge Systems**
@@ -72,7 +71,6 @@ Building **Tary** — a voice-and-video AI assistant that runs your calls, brows
 ![Blue Team Defense](https://img.shields.io/badge/Blue_Team_Edge_Defense-F8FAFC?style=for-the-badge&logo=hackthebox&logoColor=059669)
 ![STIX 2.1 / TAXII](https://img.shields.io/badge/STIX_2.1_%2F_TAXII-F8FAFC?style=for-the-badge&logo=shield&logoColor=7C3AED)
 ![LLM Orchestration](https://img.shields.io/badge/LLM_Orchestration-F8FAFC?style=for-the-badge&logo=openai&logoColor=111827)
-![Voice AI](https://img.shields.io/badge/Voice_AI_%2F_Vapi_%2F_ElevenLabs-F8FAFC?style=for-the-badge&logo=elevenlabs&logoColor=111827)
 ![Autonomous Vehicles](https://img.shields.io/badge/AV_Edge_Operations-F8FAFC?style=for-the-badge&logo=nvidia&logoColor=76B900)
 
 **Web, Infra & 3D**
@@ -81,10 +79,6 @@ Building **Tary** — a voice-and-video AI assistant that runs your calls, brows
 ![React](https://img.shields.io/badge/React-F8FAFC?style=for-the-badge&logo=react&logoColor=0EA5E9)
 ![Docker](https://img.shields.io/badge/Docker-F8FAFC?style=for-the-badge&logo=docker&logoColor=2496ED)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-F8FAFC?style=for-the-badge&logo=githubactions&logoColor=2088FF)
-![Linux](https://img.shields.io/badge/Linux_%2F_systemd-F8FAFC?style=for-the-badge&logo=linux&logoColor=111827)
-![Supabase](https://img.shields.io/badge/Supabase-F8FAFC?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
-![Railway](https://img.shields.io/badge/Railway-F8FAFC?style=for-the-badge&logo=railway&logoColor=111827)
-![Vercel](https://img.shields.io/badge/Vercel-F8FAFC?style=for-the-badge&logo=vercel&logoColor=111827)
 ![Three.js](https://img.shields.io/badge/Three.js-F8FAFC?style=for-the-badge&logo=threedotjs&logoColor=111827)
 
 ---
@@ -108,7 +102,7 @@ Building **Tary** — a voice-and-video AI assistant that runs your calls, brows
 
 <p>
   <img src="./profile-summary-card-output/github/2-most-commit-language.svg" alt="Top Languages by Commit" height="170" />
-  <img src="./profile-summary-card-output/github/4-productive-time.svg" alt="Commits by Hour (UTC-05:00)" height="170" />
+
 </p>
 
 <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/qanvass/qanvass/output/github-contribution-grid-snake.svg" />
